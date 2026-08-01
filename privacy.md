@@ -10,7 +10,7 @@ This Privacy Policy explains how the **RoutePick** app ("the App", "we", "us") h
 your information. RoutePick is a running & walking app that auto‑generates loop
 courses and records your activity.
 
-> Developer / operator: *RoutePick* (fill in your legal or trading name here)
+> Developer / operator: *RoutePick* (Hiroshi Miyawaki)
 > Contact: **miya.no1v10@gmail.com**
 
 ## Summary (plain language)
@@ -111,7 +111,7 @@ Questions about privacy? Email **miya.no1v10@gmail.com**.
 説明するものです。RoutePick は周回コースを自動生成し、走行・歩行を記録するランニング／
 ウォーキングアプリです。
 
-> 提供者: *RoutePick*（運営者名・屋号をここに記入してください）
+> 提供者: *RoutePick*（宮脇裕史）
 > お問い合わせ: **miya.no1v10@gmail.com**
 
 ## 要約（かんたんに）

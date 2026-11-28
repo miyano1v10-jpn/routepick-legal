@@ -17,8 +17,8 @@ guidance.
 
 **How do I create a course?**
 On the home screen tap **Create a course**, choose your mode (run/walk), pick a goal
-(distance, time, or calories) and a direction, then generate. Tap the 🎲 to re‑roll for a
-different route.
+(distance, time, or calories) and a direction, then generate. Tap **Re-roll** (🎲) for a
+different route. The button is enabled once your current location has been found.
 
 **Why does it ask for location, including in the background?**
 Location is needed to build a course from where you are, to record your track, and to
@@ -33,7 +33,7 @@ and that location access is allowed.
 
 **"Run now" (free run).**
 Tap **Run now** to start recording immediately without creating a course. Afterwards you
-can tap **Save this track as a course** on the results screen.
+can tap **Save this route as a course** on the results screen.
 
 **Voice guidance isn't speaking.**
 Voice navigation is free and available on generated courses. Make sure the mute button in
@@ -43,6 +43,12 @@ in Settings. Shared courses and free runs do not include voice guidance.
 **How does sharing work?**
 Share a course via link. Whoever opens it can run the exact same loop in the App.
 Sharing and receiving courses is always **free and unlimited**.
+
+**Will my courses and runs carry over to a new iPhone?**
+Yes, if you are signed in to iCloud. Your saved courses and run records are backed up to
+your own iCloud and sync across devices signed in with the same Apple Account (it may take
+a few minutes). You can check the status in **Settings › iCloud Sync**. Your settings
+(weight, pace, goals) are not synced.
 
 ## RoutePick Pro
 
@@ -55,8 +61,9 @@ Sharing and receiving courses is always **free and unlimited**.
 
 **Price:** ¥300/month or ¥3,000/year. The yearly plan includes a **7‑day free trial**.
 
-**Free plan limits:** up to 3 course generations per day (watch a reward ad for more).
-Recording, viewing history, and sharing/receiving courses are always free.
+**Free plan limits:** up to 3 course generations per day (up to 10 per day during your first
+7 days); watch a reward ad for 3 more. A generation only counts when a course is actually
+created. Recording, viewing history, and sharing/receiving courses are always free.
 
 **Restore purchases.**
 If you reinstalled or switched devices, open **Settings › RoutePick Pro › Restore
@@ -71,13 +78,18 @@ until the end of the paid period.
 - **No route / map is blank:** check internet and location permission, then retry.
 - **Distance looks off:** GPS accuracy varies; points worse than 30 m accuracy are
   discarded, so tunnels/tall buildings can affect results.
-- **Recording stopped in the background:** ensure Location is set to "Always" or that the
-  running screen was active when you locked the phone; check Low Power Mode.
+- **Recording stopped in the background:** start recording with the app open, then lock the
+  phone — "While Using the App" location access is enough. Make sure Location Services for
+  RoutePick isn't set to "Never", and check Low Power Mode.
+- **Courses/runs don't appear on my other device:** check that both devices use the same
+  Apple Account with iCloud turned on, and that iCloud isn't full.
 
 ## Legal
 - Privacy Policy: [privacy.md](privacy.md)
 - Terms of Use: Apple's standard EULA —
   <https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>
+- Route data: © openrouteservice by HeiGIT | Data from OpenStreetMap
+  (<https://www.openstreetmap.org/copyright>)
 
 ---
 
@@ -95,7 +107,8 @@ until the end of the paid period.
 
 **コースの作り方は？**
 ホームで **コースを作る** をタップし、モード（ラン／ウォーク）、目標（距離・時間・カロリー）、
-回り方を選んで生成します。🎲 で別ルートを引き直せます。
+回り方を選んで生成します。**引き直す**（🎲）で別ルートにできます。現在地が取得できると
+ボタンが押せるようになります。
 
 **なぜ位置情報（バックグラウンド含む）が必要なの？**
 現在地からのコース生成、走行軌跡の記録、曲がり角の音声案内のために使用します。画面オフや
@@ -119,6 +132,12 @@ until the end of the paid period.
 コースはリンクで共有できます。受け取った人はアプリで同じ周回コースをそのまま走れます。
 共有・受け取りは常に**無料・無制限**です。
 
+**機種変更したらコースや記録はどうなる？**
+iCloud にサインインしていれば引き継がれます。保存コースと走行記録はご自身の iCloud に
+バックアップされ、同じ Apple アカウントの端末間で同期されます（反映に数分かかることが
+あります）。状態はアプリの **設定 › iCloud同期** で確認できます。設定（体重・ペース・目標）は
+同期されません。
+
 ## RoutePick Pro
 
 **特典**
@@ -130,8 +149,9 @@ until the end of the paid period.
 
 **料金:** 月額 ¥300／年額 ¥3,000。年額プランは **7日間の無料トライアル** 付きです。
 
-**無料プランの制限:** コース生成は1日3回まで（リワード広告の視聴で追加可能）。走行記録・
-履歴閲覧・コースの共有／受け取りは常に無料です。
+**無料プランの制限:** コース生成は1日3回まで（インストールから7日間は1日10回まで）。
+リワード広告の視聴で3回追加できます。回数はコースが実際に作成できたときだけ数えます。
+走行記録・履歴閲覧・コースの共有／受け取りは常に無料です。
 
 **購入の復元**
 再インストールや端末変更をした場合は、**設定 › RoutePick Pro › 購入を復元** をタップして
@@ -146,10 +166,15 @@ until the end of the paid period.
 - **ルートが出ない／地図が真っ白:** 通信と位置情報の許可を確認して再試行してください。
 - **距離がおかしい:** GPS 精度は状況で変わります。精度 30m より悪い点は除外するため、
   トンネルや高層ビル街では結果に影響することがあります。
-- **バックグラウンドで記録が止まる:** 位置情報が「常に許可」になっているか、ロック時に
-  走行画面が表示されていたかをご確認ください。低電力モードにもご注意ください。
+- **バックグラウンドで記録が止まる:** アプリを開いた状態で記録を開始してから画面を
+  ロックしてください（位置情報は「アプリの使用中は許可」で記録できます）。RoutePick の
+  位置情報が「なし」になっていないか、低電力モードもご確認ください。
+- **別の端末にコース・記録が出ない:** 両方の端末が同じ Apple アカウントで iCloud がオンに
+  なっているか、iCloud の容量が不足していないかをご確認ください。
 
 ## 法的情報
 - プライバシーポリシー: [privacy.md](privacy.md)
 - 利用規約: Apple 標準 EULA —
   <https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>
+- ルートデータ: © openrouteservice by HeiGIT | Data from OpenStreetMap
+  （<https://www.openstreetmap.org/copyright>）
